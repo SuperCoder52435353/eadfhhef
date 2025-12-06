@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Master - Professional Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Auth Container -->
+    <div class="auth-container" id="authContainer">
+        <!-- Login Page -->
+        <div class="auth-page active" id="loginPage">
+            <div class="auth-box">
+                <div class="auth-logo">
+                    <div class="logo-icon">🎓</div>
+                    <h1>English Master</h1>
+                    <p>Professional Learning Platform</p>
+                </div>
+                <div id="loginAlert"></div>
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <label>Username</label>
+                        <input type="text" id="loginUsername" required autocomplete="username">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="loginPassword" required autocomplete="current-password">
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" id="rememberMe">
+                        <label for="rememberMe">Remember me</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                </form>
+                <div class="auth-link">
+                    Don't have an account? <a href="#" id="showRegisterBtn">Register here</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Register Page -->
+        <div class="auth-page" id="registerPage">
+            <div class="auth-box">
+                <div class="auth-logo">
+                    <div class="logo-icon">🎓</div>
+                    <h1>Create Account</h1>
+                    <p>Join English Master Today</p>
+                </div>
+                <div id="registerAlert"></div>
+                <form id="registerForm" class="auth-form">
+                    <div class="form-group">
+                        <label>Choose Username</label>
+                        <input type="text" id="regUsername" required minlength="3" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label>Create Password</label>
+                        <input type="password" id="regPassword" required minlength="6" autocomplete="new-password">
+                    </div>
+                    <div class="form-group">
+                        <label>Re-enter Password</label>
+                        <input type="password" id="regConfirm" required autocomplete="new-password">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Register</button>
+                </form>
+                <div class="auth-link">
+                    Already have an account? <a href="#" id="showLoginBtn">Login here</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App -->
+    <div class="app" id="mainApp">
+        <!-- Topbar -->
+        <div class="topbar">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="topbar-logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">English Master</span>
+            </div>
+            <div class="topbar-right">
+                <div class="user-menu" id="userMenu">
+                    <div class="user-avatar" id="userAvatar">U</div>
+                    <span class="user-name" id="userName">User</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-content">
+                <div class="nav-item active" data-page="dashboard">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-text">Dashboard</span>
+                </div>
+                <div class="nav-item" data-page="reading">
+                    <span class="nav-icon">📚</span>
+                    <span class="nav-text">Reading</span>
+                </div>
+                <div class="nav-item" data-page="tests">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-text">Tests</span>
+                </div>
+                <div class="nav-item" data-page="games">
+                    <span class="nav-icon">🎮</span>
+                    <span class="nav-text">Word Games</span>
+                </div>
+                <div class="nav-divider"></div>
+                <div class="nav-item" data-page="ai">
+                    <span class="nav-icon">🤖</span>
+                    <span class="nav-text">AI Assistant</span>
+                </div>
+                <div class="nav-item" data-page="progress">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-text">Progress</span>
+                </div>
+                <div class="nav-item" data-page="profile">
+                    <span class="nav-icon">👤</span>
+                    <span class="nav-text">Profile</span>
+                </div>
+                <div class="nav-divider"></div>
+                <div class="nav-item hidden" id="adminNav" data-page="admin">
+                    <span class="nav-icon">🛡️</span>
+                    <span class="nav-text">Admin Panel</span>
+                </div>
+                <div class="nav-item" id="logoutBtn">
+                    <span class="nav-icon">🚪</span>
+                    <span class="nav-text">Logout</span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- Pages will be loaded here -->
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="login.js"></script>
+    <script src="dashboard.js"></script>
+    <script src="reading.js"></script>
+    <script src="tests.js"></script>
+    <script src="games.js"></script>
+    <script src="ai.js"></script>
+    <script src="progress.js"></script>
+    <script src="admin.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
